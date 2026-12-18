@@ -1,10 +1,10 @@
-def area(l, c):
-    a = l * c
-    print (f"A área do terreno {l}X{c} é de: {a}")
+def area(width, length):
+    total = width * length
+    print (f"The area of the land {width}X{length} is: {total}")
 
-print ("         Land control")
+print (f"{' '*9}Land control")
 print ('-'*30)
 
-l = float(input("What is the plot land's width? "))
-c = float(input("What is the plot land's length? "))
-area(l, c)
+wid = float(input("What is the plot land's width? "))
+leng = float(input("What is the plot land's length? "))
+area(wid, leng)
